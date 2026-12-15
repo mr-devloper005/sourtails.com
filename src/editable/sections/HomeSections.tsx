@@ -59,9 +59,6 @@ export function EditableHomeHero({ primaryTask, primaryRoute, posts, timeSection
             <Radio className="h-3.5 w-3.5 text-[var(--slot4-accent)]" />
             {heroBadge}
           </span>
-          <span className="text-sm font-semibold text-[var(--slot4-muted-text)]">
-            {new Date().toLocaleDateString(undefined, { weekday: 'long', day: 'numeric', month: 'long' })}
-          </span>
         </div>
 
         <h1 className="ea-hero-in ea-hero-in-2 editable-display mt-6 max-w-5xl text-balance text-4xl font-black leading-[0.98] tracking-[-0.02em] sm:text-6xl lg:text-[5rem]">

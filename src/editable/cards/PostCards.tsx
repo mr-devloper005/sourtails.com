@@ -254,7 +254,6 @@ export function NewsCard({ post, href }: { post: SitePost; href: string }) {
         </p>
         <div className="mt-4 flex items-center gap-4 text-xs font-semibold text-[var(--slot4-muted-text)]">
           <span className="inline-flex items-center gap-1.5"><MessageCircle className="h-3.5 w-3.5" /> Discuss</span>
-          <span className="inline-flex items-center gap-1.5"><Clock3 className="h-3.5 w-3.5" /> {new Date().toLocaleDateString(undefined, { day: 'numeric', month: 'short' })}</span>
         </div>
       </div>
     </Link>
